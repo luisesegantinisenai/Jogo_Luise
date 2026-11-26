@@ -12,7 +12,16 @@ let listaNomes = [
     "octorrinolaringologista",
     "tiranossauro-rex",
     "hipersensibilidade",
-    "inconstitucionalidade"
+    "inconstitucionalidade",
+    "abacaxi",
+    "geladeira",
+    "computador",
+    "avestruz",
+    "coruja",
+    "sebastião",
+    "vingador",
+    "ar-condicionado",
+    "desinfetante"
 ]
 
 let codigoSecreto = Math.round(Math.random() * 5)
